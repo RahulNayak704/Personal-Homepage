@@ -1,4 +1,5 @@
 import { renderFootball } from "./football.js";
+import { initLeagueTable } from "./league-table.js";
 
 function initFooterYear() {
   const yearEl = document.getElementById("year");
@@ -34,4 +35,5 @@ function initSmoothScroll() {
   initFooterYear();
   initFootball();
   initSmoothScroll();
+  initLeagueTable();
 })();

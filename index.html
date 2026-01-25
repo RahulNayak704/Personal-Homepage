@@ -202,28 +202,149 @@
         </div>
       </section>
 
-      <section class="content-section py-5" id="starting-xi">
+      <section class="content-section py-5" id="league-table">
         <div class="container">
-          <h2 class="section-title">My Starting XI</h2>
+          <h2 class="section-title">Premier League Table</h2>
           <p class="section-intro">
-            4-3-3 formation: courses, projects, and certifications.
+            Courses and projects competing for the top spot.
           </p>
-          <div class="pitch" role="img" aria-label="Formation diagram 4-3-3">
-            <div class="pitch-line pitch-line--half"></div>
-            <div class="pitch-line pitch-line--center"></div>
-            <div class="player player--gk" data-position="GK">GCP ML Engineer</div>
-            <div class="player player--def" data-position="DEF">Algorithms</div>
-            <div class="player player--def" data-position="DEF">DBMS</div>
-            <div class="player player--def" data-position="DEF">Computer Systems</div>
-            <div class="player player--def" data-position="DEF">
-              Programming Design Paradigm
+          <div class="league-table-wrapper">
+            <table class="league-table" role="table" aria-label="Premier League table showing courses and projects">
+              <thead>
+                <tr>
+                  <th class="league-pos">Pos</th>
+                  <th class="league-team">Team</th>
+                  <th class="league-stat">P</th>
+                  <th class="league-stat">W</th>
+                  <th class="league-stat">D</th>
+                  <th class="league-stat">L</th>
+                  <th class="league-stat">GD</th>
+                  <th class="league-stat league-points">Pts</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="league-row league-row--champions">
+                  <td class="league-pos">1</td>
+                  <td class="league-team">GCP ML Engineer</td>
+                  <td class="league-stat">10</td>
+                  <td class="league-stat">9</td>
+                  <td class="league-stat">1</td>
+                  <td class="league-stat">0</td>
+                  <td class="league-stat">+15</td>
+                  <td class="league-stat league-points">28</td>
+                </tr>
+                <tr class="league-row league-row--champions">
+                  <td class="league-pos">2</td>
+                  <td class="league-team">Algorithms</td>
+                  <td class="league-stat">10</td>
+                  <td class="league-stat">8</td>
+                  <td class="league-stat">2</td>
+                  <td class="league-stat">0</td>
+                  <td class="league-stat">+12</td>
+                  <td class="league-stat league-points">26</td>
+                </tr>
+                <tr class="league-row league-row--champions">
+                  <td class="league-pos">3</td>
+                  <td class="league-team">Foundations of AI</td>
+                  <td class="league-stat">10</td>
+                  <td class="league-stat">7</td>
+                  <td class="league-stat">2</td>
+                  <td class="league-stat">1</td>
+                  <td class="league-stat">+10</td>
+                  <td class="league-stat league-points">23</td>
+                </tr>
+                <tr class="league-row league-row--europa">
+                  <td class="league-pos">4</td>
+                  <td class="league-team">Police Records</td>
+                  <td class="league-stat">10</td>
+                  <td class="league-stat">7</td>
+                  <td class="league-stat">1</td>
+                  <td class="league-stat">2</td>
+                  <td class="league-stat">+8</td>
+                  <td class="league-stat league-points">22</td>
+                </tr>
+                <tr class="league-row league-row--europa">
+                  <td class="league-pos">5</td>
+                  <td class="league-team">DBMS</td>
+                  <td class="league-stat">10</td>
+                  <td class="league-stat">6</td>
+                  <td class="league-stat">3</td>
+                  <td class="league-stat">1</td>
+                  <td class="league-stat">+7</td>
+                  <td class="league-stat league-points">21</td>
+                </tr>
+                <tr class="league-row">
+                  <td class="league-pos">6</td>
+                  <td class="league-team">Fuel Consumption ML</td>
+                  <td class="league-stat">10</td>
+                  <td class="league-stat">6</td>
+                  <td class="league-stat">2</td>
+                  <td class="league-stat">2</td>
+                  <td class="league-stat">+5</td>
+                  <td class="league-stat league-points">20</td>
+                </tr>
+                <tr class="league-row">
+                  <td class="league-pos">7</td>
+                  <td class="league-team">Computer Systems</td>
+                  <td class="league-stat">10</td>
+                  <td class="league-stat">5</td>
+                  <td class="league-stat">3</td>
+                  <td class="league-stat">2</td>
+                  <td class="league-stat">+4</td>
+                  <td class="league-stat league-points">18</td>
+                </tr>
+                <tr class="league-row">
+                  <td class="league-pos">8</td>
+                  <td class="league-team">NBA Prediction</td>
+                  <td class="league-stat">10</td>
+                  <td class="league-stat">5</td>
+                  <td class="league-stat">2</td>
+                  <td class="league-stat">3</td>
+                  <td class="league-stat">+3</td>
+                  <td class="league-stat league-points">17</td>
+                </tr>
+                <tr class="league-row">
+                  <td class="league-pos">9</td>
+                  <td class="league-team">Mobile App Dev</td>
+                  <td class="league-stat">10</td>
+                  <td class="league-stat">4</td>
+                  <td class="league-stat">4</td>
+                  <td class="league-stat">2</td>
+                  <td class="league-stat">+2</td>
+                  <td class="league-stat league-points">16</td>
+                </tr>
+                <tr class="league-row">
+                  <td class="league-pos">10</td>
+                  <td class="league-team">Financial Data</td>
+                  <td class="league-stat">10</td>
+                  <td class="league-stat">4</td>
+                  <td class="league-stat">3</td>
+                  <td class="league-stat">3</td>
+                  <td class="league-stat">+1</td>
+                  <td class="league-stat league-points">15</td>
+                </tr>
+                <tr class="league-row">
+                  <td class="league-pos">11</td>
+                  <td class="league-team">Programming Design Paradigm</td>
+                  <td class="league-stat">10</td>
+                  <td class="league-stat">3</td>
+                  <td class="league-stat">4</td>
+                  <td class="league-stat">3</td>
+                  <td class="league-stat">0</td>
+                  <td class="league-stat league-points">13</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="league-legend">
+              <span class="legend-item">
+                <span class="legend-color legend-color--champions"></span>
+                Champions League
+              </span>
+              <span class="legend-item">
+                <span class="legend-color legend-color--europa"></span>
+                Europa League
+              </span>
             </div>
-            <div class="player player--mid" data-position="MID">Foundations of AI</div>
-            <div class="player player--mid" data-position="MID">Mobile App Dev</div>
-            <div class="player player--mid" data-position="MID">Police Records</div>
-            <div class="player player--fwd" data-position="FWD">Fuel Consumption ML</div>
-            <div class="player player--fwd" data-position="FWD">NBA Prediction</div>
-            <div class="player player--fwd" data-position="FWD">Financial Data</div>
           </div>
         </div>
       </section>

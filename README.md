@@ -6,7 +6,7 @@
 
 ## About
 
-This is a front-end-only static personal homepage built with vanilla HTML5, CSS3, and ES6+ JavaScript. It showcases my skills, courses, projects, and hobbies. The site uses Bootstrap 5 for layout, ES6 modules for scripting, and includes football-themed original components: a **football-style project grid** (one circular ball with four black/white panels, each linking to a GitHub project), a **match-stats strip** in the hero (Projects · Courses · Skills), and **My Starting XI** (4-3-3 formation of courses, projects, and certifications on a pitch).
+This is a front-end-only static personal homepage built with vanilla HTML5, CSS3, and ES6+ JavaScript. It showcases my skills, courses, projects, and hobbies. The site uses Bootstrap 5 for layout, ES6 modules for scripting, and includes football-themed original components: a **football-style project grid** (one circular ball with four black/white panels, each linking to a GitHub project), a **match-stats strip** in the hero (Projects · Courses · Skills), and a **Premier League Table** (courses and projects competing in a league format).
 
 ## Screenshot
 
@@ -15,7 +15,7 @@ This is a front-end-only static personal homepage built with vanilla HTML5, CSS3
 ## Structure
 
 ```
-├── index.html          # Homepage (skills, courses, Starting XI, football projects, hobbies)
+├── index.html          # Homepage (skills, courses, Premier League Table, football projects, hobbies)
 ├── projects.html       # Cards with GitHub links
 ├── about.html          # About / AI-generated content page
 ├── css/

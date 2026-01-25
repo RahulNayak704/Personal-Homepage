@@ -1,6 +1,6 @@
 # Design Document — Rahul Nayak Personal Homepage
 
-## 1. Description
+## 1. Project Description
 
 This is a **personal homepage** for Rahul Nayak, an MS Computer Science student at Northeastern University. The site is a static, front-end-only application built with vanilla HTML5, CSS3, and ES6+ JavaScript. It presents the author's skills, courses, projects (with links to GitHub repositories), and hobbies. A **football-style grid** of project images/links serves as the primary creative component. The site uses Bootstrap 5 for layout, ES6 modules for scripts, and is structured so that CSS, JS, and images live in separate folders. The goal is to provide a clear, professional, and accessible portfolio entry point.
 
@@ -44,7 +44,8 @@ This is a **personal homepage** for Rahul Nayak, an MS Computer Science student 
 - **Skills:** Section title “Technical Skills”. Grid of cards (Bootstrap row/col): Machine Learning & Cloud, Programming, Databases & API, Web & Tools. Each card has a short bullet/list of items.
 - **Courses:** Section title “Courses”. Single column list: Programming Design Paradigm, Algorithms, Foundations of AI, Database Management Systems, Computer Systems, Mobile Application Development.
 - **Projects:** Section title "Projects". Short intro line, then **football grid**: one circular ball divided into 4 black/white panels. Each panel: small image + project name; click opens GitHub in a new tab.
-- **Hobbies:** Section title “Hobbies”. Row of pills/badges: Football, Cricket, Basketball, Volleyball, Cooking, Music, Reading, Travel, Photography.
+- **Premier League Table:** Section title "Premier League Table". A football league table showing courses and projects as teams competing for the top spot, with positions, matches played (P), wins (W), draws (D), losses (L), goal difference (GD), and points (Pts). Top 3 highlighted for Champions League, positions 4-5 for Europa League.
+- **Hobbies:** Section title "Hobbies". Row of pills/badges: Football, Cricket, Basketball, Volleyball, Cooking, Music, Reading, Travel, Photography.
 - **Footer:** One line: “© [year] Rahul Nayak. Boston, MA | nayak.ra@northeastern.edu”. Dark background.
 
 ### Projects Page (projects.html) — Wireframe Description
