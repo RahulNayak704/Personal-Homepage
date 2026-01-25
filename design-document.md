@@ -7,13 +7,11 @@ This is a **personal homepage** for Rahul Nayak, an MS Computer Science student 
 ## 2. User Personas
 
 - **Recruiter / Hiring Manager (Primary)**
-
   - Goal: Quickly see technical skills, relevant courses, and project work.
   - Needs: Clear navigation, project links, contact/links (GitHub, LinkedIn).
   - Context: Scanning on desktop or laptop; may check on mobile.
 
 - **Classmate / Peer (Secondary)**
-
   - Goal: Understand what you’re working on and find project repos.
   - Needs: Easy access to projects and a short “about” context.
   - Context: Usually on laptop or phone.

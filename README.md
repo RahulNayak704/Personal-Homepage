@@ -1,7 +1,7 @@
 # Rahul Nayak — Personal Homepage
 
 **Author:** Rahul Nayak  
-**Class Link:** Web Development 
+**Class Link:** Web Development
 **Email:** nayak.ra@northeastern.edu
 
 ## About
@@ -10,7 +10,7 @@ This is a front-end-only static personal homepage built with vanilla HTML5, CSS3
 
 ## Screenshot
 
-![Homepage screenshot](screenshot.png)  
+![Homepage screenshot](screenshot.png)
 
 ## Structure
 
