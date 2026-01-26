@@ -16,13 +16,13 @@ This is a front-end-only static personal homepage built with vanilla HTML5, CSS3
 ## Structure
 
 ```
-├── index.html          # Homepage (skills, courses, Premier League Table, football projects, hobbies)
+├── index.html          # Homepage
 ├── projects.html       # Cards with GitHub links
 ├── about.html          # About / AI-generated content page
 ├── css/
 │   └── main.css        # Custom styles
 ├── js/
-│   ├── main.js         # Entry module (type="module")
+│   ├── main.js         # Entry module
 │   └── football.js     # Football project grid component
 ├── images/
 │   ├── favicon.svg     # Site icon
@@ -30,7 +30,7 @@ This is a front-end-only static personal homepage built with vanilla HTML5, CSS3
 ├── package.json
 ├── README.md
 ├── LICENSE             # MIT
-└── design-document.md  # Design doc (personas, user stories, mockups)
+└── design-document.md  # Design doc
 ```
 
 ## Instructions to Build / Run
