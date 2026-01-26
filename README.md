@@ -1,8 +1,9 @@
 # Rahul Nayak — Personal Homepage
 
 **Author:** Rahul Nayak  
-**Class Link:** Web Development
-**Email:** nayak.ra@northeastern.edu
+**Class Link:** Web Development  
+**Email:** nayak.ra@northeastern.edu  
+**Live Site:** https://rahulnayak704.github.io/Personal-Homepage/
 
 ## About
 
