@@ -2,7 +2,7 @@
 
 ## 1. Project Description
 
-This is a **personal homepage** for Rahul Nayak, an MS Computer Science student at Northeastern University. The site is a static, front-end-only application built with vanilla HTML5, CSS3, and ES6+ JavaScript. It presents the author's skills, courses, projects (with links to GitHub repositories), and hobbies. A **football-style grid** of project images/links serves as the primary creative component. The site uses Bootstrap 5 for layout, ES6 modules for scripts, and is structured so that CSS, JS, and images live in separate folders. The goal is to provide a clear, professional, and accessible portfolio entry point.
+This is a personal homepage for Rahul Nayak, an MS Computer Science student at Northeastern University. The site is a static, front-end-only application built with vanilla HTML5, CSS3, and ES6+ JavaScript. It presents the author's skills, courses, projects, and hobbies. A football-style grid of project images/links serves as the primary creative component. The site uses Bootstrap 5 for layout, ES6 modules for scripts, and is structured so that CSS, JS, and images live in separate folders. The goal is to provide a clear, professional, and accessible portfolio entry point.
 
 ## 2. User Personas
 
@@ -39,26 +39,26 @@ This is a **personal homepage** for Rahul Nayak, an MS Computer Science student 
 
 ### Homepage (index.html) — Wireframe Description
 
-- **Top:** Fixed/navbar with “Rahul Nayak” and links: Home | Projects | About. Dark background, light text.
+- **Top:** Fixed/navbar and links: Home | Projects | About. Dark background, light text.
 - **Hero:** Full-width band (gradient blue). Left: “Hi, I’m Rahul Nayak”, subtitle (Northeastern, Boston), short bio, two buttons: GitHub, LinkedIn.
 - **Skills:** Section title “Technical Skills”. Grid of cards (Bootstrap row/col): Machine Learning & Cloud, Programming, Databases & API, Web & Tools. Each card has a short bullet/list of items.
 - **Courses:** Section title “Courses”. Single column list: Programming Design Paradigm, Algorithms, Foundations of AI, Database Management Systems, Computer Systems, Mobile Application Development.
 - **Projects:** Section title "Projects". Short intro line, then **football grid**: one circular ball divided into 4 black/white panels. Each panel: small image + project name; click opens GitHub in a new tab.
 - **Premier League Table:** Section title "Premier League Table". A football league table showing courses and projects as teams competing for the top spot, with positions, matches played (P), wins (W), draws (D), losses (L), goal difference (GD), and points (Pts). Top 3 highlighted for Champions League, positions 4-5 for Europa League.
 - **Hobbies:** Section title "Hobbies". Row of pills/badges: Football, Cricket, Basketball, Volleyball, Cooking, Music, Reading, Travel, Photography.
-- **Footer:** One line: “© [year] Rahul Nayak. Boston, MA | nayak.ra@northeastern.edu”. Dark background.
+- **Footer:** One line: “ Rahul Nayak. Boston, MA | nayak.ra@northeastern.edu”. Dark background.
 
 ### Projects Page (projects.html) — Wireframe Description
 
 - Same header/footer as homepage; “Projects” is active in nav.
 - One title: “Projects”.
-- Grid of 4 cards (Bootstrap). Each card: image on top (with meaningful `alt`), title, short description, “View on GitHub” button. Cards are responsive (e.g. 1 col mobile, 2–4 col desktop).
+- Grid of 4 cards (Bootstrap). Each card: image on top , title, short description, “View on GitHub” button. Cards are responsive (e.g. 1 col mobile, 2–4 col desktop).
 
 ### About Page (about.html) — Wireframe Description
 
-- Same header/footer; “About” is active in nav.
-- One title: “About”.
-- Sections: **Background** (education, location), **Experience** (Origami, ResolveTech, GCP), **Beyond Code** (sports, cooking, music, reading, travel, photography). Short disclaimer that this page includes AI-generated narrative content.
+- Same header/footer; About is active in nav.
+- One title: About.
+- Sections: Background (education, location), **Experience** (Origami, ResolveTech, GCP), Beyond Code (sports, cooking, music, reading, travel, photography). Short disclaimer that this page includes AI-generated narrative content.
 
 ### Football Component (Creative Element)
 
