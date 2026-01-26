@@ -60,7 +60,6 @@ No build step is required; the site is static and runs without a backend.
 
 - HTML5, CSS3, ES6+ (modules)
 - Bootstrap 5.3 (grid + components)
-- No jQuery, no backend, no component frameworks
 
 ## License
 
