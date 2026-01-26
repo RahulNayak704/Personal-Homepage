@@ -154,7 +154,6 @@ export function initLeagueTable() {
   headers.forEach((header, index) => {
     if (index === 0) return;
     header.style.cursor = "pointer";
-    header.setAttribute("role", "button");
     header.setAttribute("tabindex", "0");
     header.setAttribute("aria-label", `Sort by ${header.textContent.trim()}`);
 
@@ -174,7 +173,7 @@ export function initLeagueTable() {
 
     if (teamData) {
       row.style.cursor = teamData.type === "project" ? "pointer" : "pointer";
-      row.setAttribute("role", teamData.type === "project" ? "link" : "button");
+      row.setAttribute("tabindex", "0");
       row.setAttribute(
         "aria-label",
         teamData.type === "project"
