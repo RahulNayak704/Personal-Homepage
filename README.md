@@ -10,7 +10,7 @@ This is a front-end-only static personal homepage built with vanilla HTML5, CSS3
 
 ## Screenshot
 
-![Homepage screenshot](screenshot.png)
+![Homepage screenshot](images/screenshot.png)
 
 ## Structure
 
