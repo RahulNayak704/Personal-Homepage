@@ -61,6 +61,18 @@ No build step is required; the site is static and runs without a backend.
 - HTML5, CSS3, ES6+ (modules)
 - Bootstrap 5.3 (grid + components)
 
+## Use of Generative AI
+
+- This project used ChatGPT (OpenAI) as a support tool during development.
+Usage:
+- Helped with HTML/CSS formatting and layout improvements.
+- Assisted in refining content structure and readability.
+- Used experimentally to explore a football-related feature idea.
+Example Prompts:
+- “Help format this HTML/CSS section for better layout.”
+- “Suggest improvements for spacing and alignment.”
+- “Brainstorm ideas for a football feature.”
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
